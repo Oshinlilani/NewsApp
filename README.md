@@ -1,12 +1,38 @@
-# React + Vite
+📰 NewsApp
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React + Vite application that displays the latest news using the NewsAPI.
+Built with Tailwind CSS, it features search, category filters, and dark mode toggle.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔍 Search bar – find specific news articles
 
-## Expanding the ESLint configuration
+📂 Category filter – browse by business, sports, technology, etc.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🌙 Dark mode toggle – switch between light/dark themes
+
+📱 Responsive design – works seamlessly on mobile & desktop
+
+⚡ Powered by NewsAPI – fetches live headlines
+
+🛠️ Tech Stack
+
+React (Vite) – frontend framework
+
+Tailwind CSS – styling & responsiveness
+
+Axios – API requests
+
+NewsAPI – news data
+
+📌 Learnings
+
+Using React hooks (useState, useEffect, useContext)
+
+Fetching & handling API data with Axios
+
+Managing theme switching with Tailwind’s dark: classes
+
+Creating a clean, responsive UI
+
+✨ If you like this project, don’t forget to ⭐ the repo!
